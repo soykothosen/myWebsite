@@ -1,0 +1,95 @@
+primary_name: "<b>MD SOYKOT HOSEN</b>"
+secondary_name: ""
+navbar_name: "Soykot Hosen"
+
+positions:
+- name: <b>AI Researcher & Software Engineer | Founder & CEO at <a href ="https://www.facebook.com/codestudio4" target = "_blank">Code Studio </a> (18 Team Members, 20+ Live Apps) | Founder & Researcher, <a href ="https://www.linkedin.com/company/code-studio-ai-research-lab/" target = "_blank">Code Studio AI Research Lab</a> (15+ Researchers) | Building AI Products & Software Solutions</b>
+#- name: Code Studio AI Research Lab
+ # logo: /assets/images/badges/AILabLogo.png # Logo is optional
+
+
+email: "soykot.ruet.cse@gmail.com"
+cv_link: /assets/images/photos/soykot.png
+#gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
+github: soykothosen
+#twitter: your_twitter_id  # Do not include the '@' symbol
+# wechat_qrcode: /assets/images/etc/wechat.jpg
+# wechat_prompt: >-
+#   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
+linkedin: soykot-hosen
+# orcid: 0000-0000-0000-0000
+
+short_bio_text_justify: false
+short_bio: >-
+  <p>I am an AI Researcher, Software Engineer, and Entrepreneur focused on building scalable mobile applications and AI-powered software solutions.</p>
+
+    <p>I am the Founder & CEO of Code Studio, a software development company working on real-world digital products. Currently, our <b>team has 18+ members</b> and we have successfully <b>launched 20+ live applications</b> across different domains.</p>
+
+    <p>Alongside this, I lead <b>Code Studio AI Research Lab</b>, where a team of <b>15+ research-oriented members</b> work on Artificial Intelligence, Machine Learning, and applied research projects aimed at solving real-world problems and contributing to academic publications.</p>
+
+    <p>My work combines industry development and research innovation, building production-ready mobile apps while also exploring advanced AI techniques for research and publication.</p>
+
+    <div class="section-title">
+        <span class="icon">♦</span> Interests & Focus Areas
+    </div>
+    <ul>
+        <li>Artificial Intelligence & Machine Learning</li>
+        <li>Mobile App Development (Android / iOS / Cross-platform)</li>
+        <li>Scalable Software Architecture</li>
+        <li>AI Product Development</li>
+        <li>Research & Academic Publications</li>
+    </ul>
+
+    <div class="section-title">
+        <span class="icon">♦</span> Vision
+    </div>
+    <p>My goal is to bridge the gap between research and real-world products by building AI-driven solutions that create global impact. I am also actively working towards advanced research opportunities and fully funded graduate studies in the USA.</p>
+
+    <p class="cta-text">Let’s connect if you are interested in AI, software development, or collaboration on innovative tech projects.</p>
+
+portrait_url: /assets/images/photos/soykot.png
+portrait_caption: >-
+  Soykot Hosen
+
+education:
+- name: Rajshahi University of Engineering & Technology
+  logo: /assets/images/badges/RUET.png
+  position: >- 
+    Department of Computer Science & Engineering <br/>
+    B.Sc. in Engineering
+  date: 2017 - 2021
+- name: Govt. Azzizul Haque College, Bogura
+  logo: /assets/images/badges/AHC.png
+  position: Higher Secondary Certificate
+  date: 2015 - 2016
+
+experience:
+- name: Peking University
+  logo: /assets/images/badges/PKU_red.png
+  position: Research Intern
+  date: Sep. 2019 - Jul. 2021
+experience:
+- name: Peking University
+  logo: /assets/images/badges/PKU_red.png
+  position: Research Intern
+  date: Sep. 2019 - Jul. 2021
+
+awards:
+- name: Award Name 2
+  date: 2024
+- name: Award Name 1 
+  date: 2021
+- name: A quick brown fox jumps over the lazy dog and runs away award
+  date: 2021
+
+work_experience:
+- name: TRajshahi University of Engineering & Technology
+  logo: /assets/images/badges/RUET.png
+  position: >- 
+    Department of Computer Science & Engineering <br/>
+    B.Sc. in Engineering
+  date: 2017 - 2021
+- name: TGovt. Azzizul Haque College, Bogura
+  logo: /assets/images/badges/AHC.png
+  position: Higher Secondary Certificate
+  date: 2015 - 2016
