@@ -7,10 +7,10 @@ pages:
   url: /
 - name: Publications
   url: /publications
-- name: Blog
-  url: /blog
-- name: Showcase
-  url: /showcase
-- name: Projects
-  url: /404
+# - name: Blog
+#   url: /blog
+# - name: Showcase
+#   url: /showcase
+# - name: Projects
+#   url: /404
 
